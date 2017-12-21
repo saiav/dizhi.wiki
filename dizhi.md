@@ -1,1 +1,2 @@
-最新地址: [saiav.me](http://saiav.me)
+最新可用地址: 
+[https://www.saiav.me](https://www.saiav.me) | [https://www.saiav.com](https://www.saiav.com) | [https://www.saiav.bid](https://www.saiav.bid) | [https://www.saiav.me](https://www.saiav.me) | [https://www.saiav.date](https://www.saiav.date) | [https://www.saiav.loan](https://www.saiav.loan) | [https://www.saiav.top](https://www.saiav.top) | [https://www.saiav.tv](https://www.saiav.tv) | [https://www.saiav.win](https://www.saiav.win) | [https://www.saiav.vip](https://www.saiav.vip)
